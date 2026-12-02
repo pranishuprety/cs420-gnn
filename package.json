@@ -1,0 +1,22 @@
+{
+  "name": "topic-presentation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@fontsource/caveat": "^5.3.0",
+    "@fontsource/fraunces": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/space-grotesk": "^5.3.0",
+    "animejs": "^3.2.2",
+    "katex": "^0.19.1",
+    "rough-notation": "^0.5.1",
+    "roughjs": "^4.6.6"
+  }
+}
